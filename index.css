@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+html,
+body {
+  cursor: url("images/cursor.svg"), auto;
+  height: 100%;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 4% 96%;
+}
+
+#navbar {
+  display: inline-block;
+  flex-direction: row;
+  background-color: #181818;
+  grid-template-rows: 50% 50%;
+}
+
+#menu {
+  align-items: center;
+  justify-content: flex-end;
+  display: flex;
+  flex-direction: column;
+  height: 60%;
+}
+
+#social {
+  align-items: center;
+  justify-content: flex-end;
+  display: flex;
+  flex-direction: column;
+  height: 40%;
+}
+
+.nabvar-icons {
+  margin: 15px;
+  font-size: 25px;
+  color: #4b4947;
+}
+
+.nabvar-icons:hover {
+  color: #3a6ee8;
+}
+
+.nabvar-icons-small {
+  margin: 10px;
+  font-size: 15px;
+  color: #4b4947;
+}
+
+.nabvar-icons-small:hover {
+  color: #3a6ee8;
+}
+
+.titles_big {
+  font-size: 50px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.titles_big_color {
+  font-size: 50px;
+  color: #3a6ee8;
+  font-weight: bold;
+}
+
+.titles_medium {
+  font-size: 40px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.titles_medium_color {
+  font-size: 40px;
+  color: #3a6ee8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.subtitles_small {
+  font-size: 20px;
+  color: #8d8d8d;
+}
+
+.subtitles_medium {
+  font-size: 25px;
+  color: #8d8d8d;
+  margin: 5px;
+}
+
+.paraghaps {
+  font-size: 20px;
+  color: #ffffff;
+  margin: 30px;
+}
+
+.button {
+  background-color: #1d1d1d;
+  color: #3a6ee8;
+  border: 1px solid #3a6ee8;
+  font-weight: 400;
+  font-size: 15px;
+  letter-spacing: 4px;
+  padding: 10px 18px;
+}
+
+.button:hover {
+  background-color: #3a6ee8;
+  color: #1d1d1d;
+  border: 1px solid #3a6ee8;
+}
+
+.content_two_columns {
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+
+.content_one_column {
+  display: flex;
+}
+
+.container_loader {
+  height: 100vh;
+  background: linear-gradient(to bottom right, #4b4947, #3a6ee8);
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #4b4947;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0px 0px 5px 2px rgba(255, 255, 255, 0.5);
+}
+
+/* profile */
+#profile {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  background-color: #1d1d1d;
+  justify-content: center;
+  align-items: center;
+}
+
+#profile-photo {
+  border-radius: 50%;
+  height: 45%;
+  width: 25%;
+}
+/* ---------------------------------------- */
+
+/* description and skills */
+#description {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  background-color: #1d1d1d;
+  justify-content: center;
+  align-items: center;
+}
+
+#skills {
+  background-color: #1d1d1d;
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+
+#myCanvasContainer {
+  position: relative;
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+#myCanvas {
+  margin: auto;
+}
+/* ---------------------------------------- */
+
+/* experience */
+#experience {
+  width: 100%;
+  background-color: #1d1d1d;
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.experience_divs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+#experience1 {
+  border-right: 2px solid #3a6ee8;
+  border-bottom: 2px solid #3a6ee8;
+}
+
+#experience2 {
+  border-bottom: 2px solid #3a6ee8;
+}
+
+#experience3 {
+  border-right: 2px solid #3a6ee8;
+}
+
+.experience-icons {
+  font-size: 50px;
+  color: #4b4947;
+  margin: 5px;
+}
+
+/* ---------------------------------------- */
+
+/* contact me */
+#contact_me {
+  width: 100%;
+  background-color: #1d1d1d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#form_contact_me {
+  display: flex;
+  width: 90%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.input {
+  background: #2b2b2b;
+  height: 50px;
+  width: 100%;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #8d8d8d;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.input_textarea {
+  background: #2b2b2b;
+  height: 100px;
+  width: 100%;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #8d8d8d;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+/* ---------------------------------------- */
