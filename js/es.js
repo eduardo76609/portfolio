@@ -97,5 +97,5 @@ window.ES = {
   "nav.back": "Volver a experiencia",
   "nav.label": "Principal",
   "ui.dark": "Tema oscuro",
-  "profile.photo": "Eduard Gómez sonriendo con los brazos cruzados"
+  "profile.photo": "Eduard Gómez con gafas azul oscuro y camiseta gris"
 };
