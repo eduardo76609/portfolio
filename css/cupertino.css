@@ -200,8 +200,11 @@
   .portrait {
     display: flex;
     justify-content: center;
-    align-items: flex-end;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 400px;
     height: 340px;
+    margin-inline: auto;
     overflow: hidden;
     border-radius: 36px;
     background: linear-gradient(#bfe3ff, #4aa3ff);
@@ -212,9 +215,10 @@
   }
 
   .portrait img {
-    width: auto;
-    height: 106%;
-    margin-bottom: -10%;
+    flex: none;
+    width: 108%;
+    height: auto;
+    margin-top: 28px;
   }
 
   .hero-text {
